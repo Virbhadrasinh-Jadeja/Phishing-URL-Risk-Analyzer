@@ -1,0 +1,6 @@
+Before submitting:
+- Replace no content with false claims; this is a rule-based educational project, not an AI system.
+- Run the app and take your own screenshots of it working.
+- Run the unit tests.
+- If the form asks for a GitHub link, upload this project to your own repository first; do not invent a repository URL.
+- If Labmentix requires an existing independent project, ask whether this newly created educational project is acceptable.

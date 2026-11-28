@@ -1,0 +1,17 @@
+Suggested manual test cases (do not visit these URLs; enter them as text only):
+
+1. https://example.com
+   Expected: Low risk, no obvious indicators.
+
+2. http://example.com/login
+   Expected: At least HTTP and sensitive-action indicators.
+
+3. http://192.0.2.1/verify
+   Expected: IP-host and sensitive-action indicators.
+   Note: 192.0.2.1 is a documentation-only example address.
+
+4. https://bit.ly/example
+   Expected: URL-shortener indicator.
+
+5. A very long URL with several hyphens and subdomains
+   Expected: Multiple heuristic indicators.
